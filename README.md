@@ -43,7 +43,7 @@ I'm always eager to learn new technologies, improve my software engineering skil
   <img width="12" />
   <img src="https://thesvg.org/icons/postgresql/default.svg" height="40" alt="javascript logo"  />
   <img width="12" />
-  <img src="https://thesvg.org/icons/shadcn-ui/default.svg" height="40" alt="javascript logo"  />
+  <img src="https://thesvg.org/icons/shadcn-ui/light.svg" height="40" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
 </div>
